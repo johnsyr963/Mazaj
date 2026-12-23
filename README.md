@@ -1,90 +1,73 @@
 <div align="center">
 
-<img src="assets/logo.png" width="112" alt="Mazaj">
+<img src="assets/logo.png" width="120" alt="Mazaj">
 
 # مزاج · Mazaj
 
-**A 24/7 ambient Arabic lo-fi station, living in one Discord voice channel.**
+**A 24/7 Arabic lo-fi station in one Discord voice channel.**
 
-Six hours of Fairuz, George Wassouf, Kadim Al Saher and Elissa, on a shuffle
-that never stops — for a **10,700-member** community.
+<img src="assets/panel.png" width="100%" alt="Mazaj's control panel in Discord: the track's own artwork, a gold progress bar, the track list and who switched last">
+
+Join the channel and the music is already on: Fairuz, George Wassouf, Kadim Al
+Saher, Elissa and more, slowed into jazz and lo-fi, on a shuffle that never
+stops. Anyone in the room can pick the next track from the panel.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <p>
-<img src="https://img.shields.io/badge/Python-3.12-201F1D?style=for-the-badge&logo=python&logoColor=EDE9E2&labelColor=201F1D" alt="Python 3.12"><img src="https://img.shields.io/badge/discord.py-2.7-201F1D?style=for-the-badge&logo=discord&logoColor=EDE9E2&labelColor=201F1D" alt="discord.py 2.7"><img src="https://img.shields.io/badge/Lavalink-v4-201F1D?style=for-the-badge&labelColor=201F1D" alt="Lavalink v4"><img src="https://img.shields.io/badge/React-19-201F1D?style=for-the-badge&logo=react&logoColor=EDE9E2&labelColor=201F1D" alt="React 19"><img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5">
+<img src="https://img.shields.io/badge/Python-3.12-201F1D?style=for-the-badge&logo=python&logoColor=EDE9E2&labelColor=201F1D" alt="Python 3.12"><img src="https://img.shields.io/badge/discord.py-2.7-201F1D?style=for-the-badge&logo=discord&logoColor=EDE9E2&labelColor=201F1D" alt="discord.py 2.7"><img src="https://img.shields.io/badge/Lavalink-v4-201F1D?style=for-the-badge&logoColor=EDE9E2&labelColor=201F1D" alt="Lavalink v4"><img src="https://img.shields.io/badge/FFmpeg-201F1D?style=for-the-badge&logo=ffmpeg&logoColor=EDE9E2&labelColor=201F1D" alt="FFmpeg"><img src="https://img.shields.io/badge/React-18-201F1D?style=for-the-badge&logo=react&logoColor=EDE9E2&labelColor=201F1D" alt="React 18"><img src="https://img.shields.io/badge/TypeScript-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript">
 </p>
 
-**[Live station page →](https://trippixn.com/Mazaj)**
+**[Live →](https://trippixn.com/mazaj)**
 
 </div>
 
 <div align="center">
 
 Mazaj is a private bot for [discord.gg/syria](https://discord.gg/syria). This is
-a preview of what it does and how it's put together — the source, its
-configuration and its audio library stay private.
+a preview of what it does and how it feels. The source stays private.
 
-**~8,600 lines Python** · **~6,100 lines TypeScript** · 22 modules · zero slash commands
+**~18,000 lines Python** · **~1,900 lines TypeScript** · **190+ tests** · zero slash commands
 
 </div>
 
-<div align="center">
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-play-dark.png"><img src="assets/icon-play-light.png" width="22" align="top" alt=""></picture> &nbsp;See it in action
 
-|  |  |  |
-|:-:|:-:|:-:|
-| <img src="assets/tile-panel.png" width="290"> | <img src="assets/tile-selector.png" width="290"> | <img src="assets/tile-profile.png" width="290"> |
-| **The panel** — gold progress bar, running timer, and the last person to change the track | **The library** — bilingual labels and real durations, one swap per person every ten minutes | **The profile** — banner mirrored from a live server-stats render shared with a sibling bot |
-
-|  |  |
+| | |
 |:-:|:-:|
-| <img src="assets/tile-welcome.png" width="450"> | <img src="assets/tile-status.png" width="450"> |
-| **Arrivals** — mentioned on the way in, never on the way out. Self-deletes after ten minutes | **Status and presence** — sixteen bilingual mood lines, mirrored so the two can never drift |
+| <img src="assets/tile-selector.png" width="440" alt="The track list open, each title in English and Arabic with its length"> | <img src="assets/tile-profile.png" width="440" alt="Mazaj's Discord profile with the server's live banner"> |
+| **The library.** Every title in English and Arabic, one switch per person every ten minutes | **The profile.** Its banner follows the server's own live one |
+| <img src="assets/tile-welcome.png" width="440" alt="A welcome message in the channel's chat"> | <img src="assets/tile-status.png" width="440" alt="The voice channel's status line in English and Arabic"> |
+| **Arrivals.** A welcome on the way in, gone after ten minutes | **The mood.** Sixteen lines in two languages, on the channel and the bot at once |
 
-</div>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-spark-dark.png"><img src="assets/icon-spark-light.png" width="22" align="top" alt=""></picture> &nbsp;Highlights
+
+- **It never goes quiet.** Every 30 seconds it checks that sound is really
+  leaving, not just that everything says "connected", and repairs what broke.
+- **Every track at the same volume.** Each mix is measured and levelled, then
+  faded in and out, so a change of track is a change of mood and nothing else.
+- **It knows the hour.** Late nights lean to lo-fi, mornings to Fairuz.
+- **Restarts pick up the song.** The track carries on from where it was.
+- **The room's own chat.** Only the people listening can read and write in it.
+- **Minimum privilege.** It knows somebody spoke; it cannot read a word of it.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bolt-dark.png"><img src="assets/icon-bolt-light.png" width="22" align="top" alt=""></picture> &nbsp;How it works
 
 ```
-                  ┌─────────────────────────┐
-  Discord ◄──────►│        MazajBot         │
-  Gateway         │                         │
-                  │  Station                │──► Lavalink (JVM)
-                  │   voice · deck · fader  │    decodes + encodes
-                  │   supervisor sweep      │    out of process
-                  │                         │
-                  │  Services               │
-                  │   panel · presence      │
-                  │   greeter · tracker     │
-                  │                         │
-                  │  API :8092  ◄───────────┼──► nginx ──► trippixn.com/Mazaj
-                  │   WebSocket, 5s push    │              React + Vite
-                  └─────────────────────────┘
+  Discord  ◄────►  Mazaj  ────►  Lavalink
+                     │           plays the sound
+                     │
+                     └────►  trippixn.com/mazaj
+                             live, with the station's sound
 ```
 
-A supervisor sweeps every 30 seconds: probes the audio node, watches for a
-stalled playhead, and detects dead air. State lives in small atomic JSON
-sidecars — no database, because nothing here needs one.
+The page shows what the channel hears, as it happens, and plays it too. One rule
+shapes it: **a page that blanks when something breaks is worse than one showing
+a stopped clock.** When the station stops, the last real values stay, the colour
+drains from them, and the page says since when.
 
-**Minimum privilege.** No `message_content`, no `members` intent. The bot knows
-somebody spoke; it cannot read a word of it.
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bars-dark.png"><img src="assets/icon-bars-light.png" width="22" align="top" alt=""></picture> &nbsp;The station page
-
-`trippixn.com/Mazaj` renders live state from a WebSocket the bot serves on
-loopback, proxied same-origin so the site's `connect-src 'self'` CSP is untouched.
-
-One rule shapes it: **a page that blanks during an incident is worse than one
-showing a stopped clock.** So the API never returns 5xx — a failure answers `200`
-with the last good payload, `ok: false`, and an honest `generated_at`. Four
-designed states read off that contract:
-
-| | |
-|:--|:--|
-| **On air** | Amber, playhead advancing |
-| **Last heard** | Values hold but drain amber → sage; the clock stops rather than being extrapolated |
-| **Off air** | Bot down, API up — the dead-air timer becomes the loudest number on the panel |
-| **No answer** | Every band and label stays; all values render as dashes |
+**Built with:** Python and discord.py for the bot · Lavalink for the channel's
+sound · FFmpeg for the page's · React and TypeScript for the page · pytest.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
